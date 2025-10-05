@@ -1,0 +1,89 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* altera como se calcula el ancho y altura total de un elemto*/
+    font-family: sans-serif;
+    background-color: white;
+}
+ #contenedor{ 
+    width: 90%;
+    border: 1px solid gray;
+    margin: 25px auto;
+    padding: 10px;
+ }
+ #cabecera{
+    height: 100px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+ }
+ #titulos{
+    padding: 5px;
+    width: 30%;
+ }
+ #titulos h1 a{
+   text-decoration: none;
+   list-style-type: none;
+ }
+#menu{
+        width: 70%;
+        height: 100%;
+        align-content: center;
+ }
+ #menu ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+ }
+ #menu ul li{
+    list-style-type: none;
+    margin-bottom: 20px;
+ }
+ #menu ul li a{
+    text-decoration: none;
+    padding: 10px;
+    margin:10px;    
+ }
+ #menu ul li a:hover{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+ }
+
+hr{
+   height: 3px;
+   background-color: black;
+
+}
+ #contenido{
+    border: 1px solid gray;
+    margin: 10px;
+    height: 400px;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+ }
+#contenido img{
+    width: 200px;
+    margin: 10px;
+}
+#peliculas{ 
+    
+    margin: 10px;
+    padding: 20px;
+}
+.films{
+   
+    margin: 10px;
+    padding: 20px;
+}
+.films h3{
+    padding: 10px;
+    color: blue;
+}
+.films ol li{
+    margin: 10px;
+}
